@@ -2,20 +2,36 @@
 # SyncForge - 5th Semester Mini Project Requirements Specification
 # Project: Real-Time Collaborative Code Editor (Operational Transformation)
 # Author: Anmol Khare
+# Repository: https://github.com/Anmolkhare772/5thsem_miniproject
 # ==============================================================================
 
 # System & Runtime Environment
 Node.js >= 18.0.0
 npm >= 9.0.0
 
-# Frontend & Build Tooling Dependencies (Node/npm Packages)
-react==19.3.1
-react-dom==19.3.1
-vite==8.3.5
-@vitejs/plugin-react==6.1.2
+# Production Dependencies (Node/npm Packages)
+react==18.3.1
+react-dom==18.3.1
+lucide-react==0.344.0
+
+# Development, Styling, Build & Testing Dependencies
+typescript==5.9.3
+vite==8.3.0
+@vitejs/plugin-react==6.1.1
+tailwindcss==3.4.19
+postcss==8.5.28
+autoprefixer==10.6.0
+vitest==5.0.0
+jsdom==24.1.3
+@testing-library/react==14.3.1
+@testing-library/jest-dom==6.9.1
+@types/react==18.3.31
+@types/react-dom==18.3.7
+@types/node==24.13.4
 
 # Project Execution Commands
 # 1. Install Dependencies: npm install
 # 2. Run Development Server: npm run dev
-# 3. Production Build: npm run build
-# 4. Preview Production Build: npm run preview
+# 3. Run Unit Tests: npm test
+# 4. Production Build: npm run build
+# 5. Preview Production Build: npm run preview
